@@ -1,1 +1,2 @@
-Welcome to the configs wiki!
+<img src="https://sr.ht/JBld.svg" style="height: 100px; width: 100px;" />
+<img src="https://wiki.archlinux.org/extensions/ArchLinux/modules/archnavbar/archlogo.svg" style="height: 100px; width: 100px;" />
